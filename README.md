@@ -8,7 +8,7 @@ This folder contains a complete, plug-and-play, offline chatbot pipeline for you
 
 To start chatting with your model:
 1. Open this folder in Windows File Explorer:
-   `C:\Users\ajays\Downloads\final_model`
+   `%USERPROFILE%\Downloads\final_model` (or your cloned `gpt2-chatbot` folder)
 2. **Double-click `start.bat`**.
 
 That's it! `start.bat` will automatically activate the local isolated virtual environment (`venv`), load your fine-tuned weights on CPU, and open an interactive terminal chat session.
@@ -82,7 +82,7 @@ generation_kwargs = dict(
 * **Terminal Closes Immediately:**
   `start.bat` has built-in `pause` directives on exit or error. If you encounter any issues, run `start.bat` from a Windows PowerShell or Command Prompt window to view the full trace:
   ```powershell
-  cd "C:\Users\ajays\Downloads\final_model"
+  cd "%USERPROFILE%\Downloads\final_model"
   .\start.bat
   ```
 * **Reinstalling Virtual Environment:**

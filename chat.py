@@ -42,7 +42,7 @@ def resolve_model_path():
     candidates = [
         script_dir,                               # When chat.py is in final_model
         os.path.join(script_dir, "final_model"),  # When chat.py is in root/parent
-        r"C:\Users\ajays\Downloads\final_model",  # Absolute fallback
+        os.path.join(os.path.expanduser("~"), "Downloads", "final_model"),  # Dynamic user fallback
     ]
 
     for path in candidates:
